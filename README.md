@@ -7,6 +7,8 @@ and vanilla JS — no build step, no dependencies, no framework.
 index.html              the page
 styles.css              design system + layout
 main.js                 the ember field
+teaser.js               opens the teaser film over the page
+teaser-2027.mp4         the teaser, portrait 9:16 with sound
 kironpunoja-logo.svg        logo, white  — also the CSS mask source
 kironpunoja-logo-black.svg  logo, black  — for light grounds
 ```

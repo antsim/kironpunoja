@@ -44,8 +44,17 @@
 
   <p class="line">Kirousta punotaan.</p>
 
+  <button class="call" type="button" hidden>Kirous saa äänen</button>
+
 </main>
 
+<!-- The teaser. The stage fades out and the embers keep drifting around it. -->
+<dialog class="teaser" aria-label="Kironpunoja, teaser 2027">
+  <video class="teaser__film" src="teaser-2027.mp4" preload="none" playsinline></video>
+  <button class="teaser__close" type="button" aria-label="Sulje video">&times;</button>
+</dialog>
+
 <script src="main.js" defer></script>
+<script src="teaser.js" defer></script>
 </body>
 </html>
